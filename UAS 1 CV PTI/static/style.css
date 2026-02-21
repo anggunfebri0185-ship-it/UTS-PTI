@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9db;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: #f4c430;
+    color: #333;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #ffd84d;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #333;
+    margin: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* JUDUL */
+h1, h2 {
+    color: #b8860b;
+}

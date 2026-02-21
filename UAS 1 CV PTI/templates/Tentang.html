@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header><h1>Tentang Saya</h1></header>
+
+	<div style="display: flex; align-items: flex-start; gap: 20px;">
+    <div class="profile-photo">
+        <img src="{{ url_for('static',filename='img/foto.jpg') }}" alt="gambar profil" width="200" style="border-radius: 10px;">
+    </div>
+
+<div class="container">
+<p>Nama : Anggun Febrianti</p>
+<p>Umur : 19 Tahun</p>
+<p>Deskripsi : Mahasiswa Informatika</p>
+</div>
+
+</body>
+</html>
